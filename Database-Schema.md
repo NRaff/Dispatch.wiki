@@ -24,7 +24,7 @@ An ERD of the Dispatch database can be found, [here](https://lucid.app/lucidchar
 | display_name | string    | not null                  |
 * index on `org_name, unique: true`
 
-`### User Channels`
+### `User Channels`
 A join table between users and the channels they belong to. A user may belong to many channels, and a channel may have many users.
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -33,4 +33,4 @@ A join table between users and the channels they belong to. A user may belong to
 | channel_id  | integer   | not null, indexed     |
 * index on `user_id`
 * index on `channel_id`
-* index on `[user_id, channel_id], unique: true` ==> A user can only belong to a channel once at a time
+* index on `[user_id, channel_id], unique: true` --> A user can only belong to a channel once at a time
