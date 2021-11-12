@@ -51,8 +51,10 @@ A join table between users and the channels they belong to. A user may belong to
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `is_private`  | boolean   | not null              |
-| `is_channel` | boolean   | not null
+| `is_channel`  | boolean   | not null              |
+| `org_id`      | integer   | not null              |
 * index on `name, unique: true`
+* index on `org_id`
 * `is_channel` is used to define the channel as a DM or as an actual channel. Display will change accordingly.
 
 ### `Messages`
