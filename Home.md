@@ -1,4 +1,5 @@
-# SlackClone
+# Dispatch
+A Slack clone.
 Below is an index of project documentation.
 * [MVP List](https://github.com/NRaff/SlackClone/wiki/MVP-List)
 * [Database Schema](https://github.com/NRaff/SlackClone/wiki/Database-Schema)
