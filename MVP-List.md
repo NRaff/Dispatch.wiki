@@ -6,19 +6,19 @@ Dipatch, a Slack clone, is a messaging application that allows users to quickly 
    * Users can use a demo login to try it out
    * Certain features are disabled unless the user is logged in
 3. Live chat (11/23/21 - 2 days)
-  * A logged in user may post a message to a general chat
+   * A logged in user may post a message to a general chat
 4. Channels (11/24/21 - 1 day)
-  * A logged in user may create a channel
-  * A logged in user may post a message to a channel
+   * A logged in user may create a channel
+   * A logged in user may post a message to a channel
 5. Direct Message (11/27/21 - 2 days - excludes Thanksgiving)
-  * A logged in user may create a new DM with another user
-  * A logged in user may post a message to that DM
+   * A logged in user may create a new DM with another user
+   * A logged in user may post a message to that DM
 6. Teams or multi-person DM (11/29/21 - 2 days)
-  * A logged in user may create a new DM with multiple users
-  * A logged in user may post a message to that DM
-7. Bonus: Replies (12/1/21 - 2 days)
-  * A logged in user may post a reply to a given message (in a channel, dm, etc.)
-7. Bonus: Search Messages (12/1/21 - 2 days)
-  * A logged in user may search messages that they have access to
+   * A logged in user may create a new DM with multiple users
+   * A logged in user may post a message to that DM
+7. Bonus: Replies (11/30/21 - 1 day)
+   * A logged in user may post a reply to a given message (in a channel, dm, etc.)
+7. Bonus: Search Messages (12/1/21 - 1 day)
+   * A logged in user may search messages that they have access to
 8. Bonus: Notifications (12/2/21 - 1 day)
-  * A user should receive a window notification when a new message is received
+   * A user should receive a window notification when a new message is received
