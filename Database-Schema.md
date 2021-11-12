@@ -50,7 +50,7 @@ A join table between users and the channels they belong to. A user may belong to
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
-| `is_private`    | boolean.  | not null              |
+| `is_private`    | boolean  | not null              |
 * index on `name, unique: true`
 
 ### `Messages`
