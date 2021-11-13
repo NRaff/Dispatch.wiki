@@ -2,5 +2,8 @@
 ```javascript
 {
   entities: {
+
+  }
+}
 ```
 
