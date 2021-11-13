@@ -13,7 +13,7 @@ Dipatch, a Slack clone, is a messaging application that allows users to quickly 
 ### 5. Direct Message & Multi-person DM (11/27/21 - 1.5 days - excludes Thanksgiving)
    * A logged in user may create a new DM with another user
    * A logged in user may post a message to that DM
-### 6. Multi Person DM (11/27/21 - 0.5 days - expected to be accelerated as result of prior DM implementation)
+ 6. Multi Person DM (11/27/21 - 0.5 days - expected to be accelerated as result of prior DM implementation)
    * A logged in user may create a new DM with multiple users
    * A logged in user may post a message to that DM
 ### 7. Production ReadMe (11/30/21 - 0.5 day)
