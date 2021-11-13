@@ -17,7 +17,7 @@ An ERD of the Dispatch database can be found, [here](https://lucid.app/lucidchar
 * index on `session_token, unique: true`
 
 ### `user_threads`
-A join table between users and the channels they belong to. A user may belong to many channels, and a channel may have many users.
+A join table between users and the threads they have access to. A user may have access to many threads, and a thread may have many users.
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
@@ -47,6 +47,7 @@ A join table between users and the channels they belong to. A user may belong to
 * index on `thread_id` --> the foreign key referencing the `threads` table
 
 ## Bonus
+Adding `organizations` will also require referencing the and organizations id in the `threads` table to establish a relationship.
 ### `organizations`
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
