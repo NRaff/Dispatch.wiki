@@ -11,7 +11,6 @@ An ERD of the Dispatch database can be found, [here](https://lucid.app/lucidchar
 | `display_name`    | string     | not null                  |
 | `session_token`   | string     | not null, indexed, unique |
 | `password_digest` | string     | not null                  |
-| `profile_img`     | attachment |                           |
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
