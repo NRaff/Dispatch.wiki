@@ -17,7 +17,7 @@ An ERD of the Dispatch database can be found, [here](https://lucid.app/lucidchar
 * index on `session_token, unique: true`
 
 ### `user_threads`
-A join table between users and the threads they have access to. A user may have access to many threads, and a thread may have many users.
+A join table between `users` and the `threads` they have access to. A user may have access to many `threads`, and a thread may have many `users`.
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
