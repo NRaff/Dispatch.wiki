@@ -32,10 +32,9 @@ A join table between users and the channels they belong to. A user may belong to
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
-| `is_private`  | boolean   | not null              |
-| `is_channel`  | boolean   | not null              |
+| `is_thread`  | boolean   | not null              |
 * index on `name, unique: true`
-* `is_thread` is used to define the channel as a DM or as an actual thread. Display will change accordingly.
+* `is_thread` is used to define the thread as a DM or as an actual thread. Display will change accordingly.
 
 ### `messages`
 | column name | data type | details               |
