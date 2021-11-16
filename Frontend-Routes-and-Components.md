@@ -17,3 +17,4 @@
       * `MessageItem`
 * `./user_profile`
    * `UserProfile`
+   * `./` to indicate that should `/user_profile` be appended to the url at any point, the `UserProfile` component should display.
