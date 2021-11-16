@@ -6,5 +6,14 @@
 * `/signup`
    * `NewUserForm`
 * `/threads`
+   * `ThreadNavIndex`
+      * `ThreadNavItem`
    * `ThreadIndex`
       * `ThreadIndexItem`
+         * `MessageIndex`
+            * `MessageItem`
+* `/threads/:threadId`
+   * `MessageIndex`
+      * `MessageItem`
+* `./user_profile`
+   * `UserProfile`
