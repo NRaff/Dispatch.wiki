@@ -3,6 +3,7 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
+* `GET /api/users` - returns all users (- as part of the bonus, this should return only users within the same organization -)
 * `GET /api/users/:id` - returns the user information for the user's profile and a payload of their threads and each thread's messages (including DMs)
 * `POST /api/users` - sign up
 ### `session`
