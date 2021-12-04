@@ -82,7 +82,7 @@
         senderId: 3,
         threadId: 3,
       }
-    }
+    },
     workspaces: {
       1: {
             id: 1,
