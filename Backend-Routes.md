@@ -9,13 +9,22 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-### `messages`
-* `POST /api/messages` - creates a new message
-* `DELETE /api/messages/:id` - deletes a message
-* `PATCH /api/messages/:id` - updates a message
-### `threads`
-* `POST /api/threads` - creates a new thread
-* `DELETE /api/threads/:id` - deletes a thread and all of the associated messages
-* `PATCH /api/threads/:id` - update a threads details (e.g. name and type)
+## Web Sockets
+### User Config Channel
+* Get all users in a given workspace
+* Get the current users details
+* Create / join / leave a workspace
+* Setup a workspace
+   * Get all workspace users
+   * Get all workspace threads (that the current user has access too)
+* Create / receive a new thread and broadcast to workspace users if applicable
+* Delete a thread and broadcast to associated users
+### Thread Chat Channel
+* Create and receive messages for a given thread
 
-Note: `GET` is excluded from `messages` and `threads` because both will be included as part of the `user` payload.
+***
+## A note about channels
+In hindsight, a more effective strategy for handling intra-workspace actions (e.g. creating/removing a thread, getting a workspace's users, etc.) would have been simplified, and likely more performant, by adding a third `Workspace Channel` for a few reasons: 
+1. Each response would only need to be broadcast to the `workspace` channel rather than multiple `user` channels
+2. Server side db queries would be substantially simplified and use fewer joins to provide requested information
+3. Server side code would be more organized and easier to extend
