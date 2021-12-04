@@ -6,12 +6,10 @@ An ERD of the Dispatch database can be found, [here](https://lucid.app/lucidchar
 | **column name** | **data type**  | **details**                   |
 |-----------------|------------|---------------------------|
 | `id`              | integer    | not null, primary key     |
-| `username`        | string     | not null, indexed, unique |
 | `email`           | string     | not null, indexed, unique |
 | `display_name`    | string     | not null                  |
 | `session_token`   | string     | not null, indexed, unique |
 | `password_digest` | string     | not null                  |
-* index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -32,7 +30,6 @@ A join table between `users` and the `threads` they have access to. A user may h
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `is_thread`  | boolean   | not null              |
-* index on `name, unique: true`
 * `is_thread` is used to define the thread as a DM or as an actual thread. Display will change accordingly.
 
 ### `messages`
