@@ -83,17 +83,27 @@
         threadId: 3,
       }
     }
+    workspaces: {
+      1: {
+            id: 1,
+            name: 'Hoth',
+            keycode: '[random string]'
+         }
+    }
   },
   ui: {
-    loading: true/false,
-    modal: true/false
+    activeThreadId: null,
+    activeWorkspaceId: 1,
+    newMessage: null
   },
   errors: {
     login: ["Incorrect username/password"],
-    newMessage: ["Recipient can't be blank"],
+    messageErrors: [],
+    threadErrors: [],
+    userErrors: []
   },
   session: {
-    currentUserId: 1
+    userId: 1
   },
 }
 ```
