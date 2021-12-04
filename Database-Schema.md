@@ -46,21 +46,20 @@ A join table between `users` and the `threads` they have access to. A user may h
 * index on `thread_id` --> the foreign key referencing the `threads` table
 
 ## Bonus
-Adding `organizations` will also require referencing the and organizations id in the `threads` table to establish a relationship.
-### `organizations`
+Adding `workspaces` will also require referencing the and organizations id in the `threads` table to establish a relationship.
+### `workspaces`
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | `id`           | integer   | not null, primary key     |
-| `org_name`     | string    | not null, indexed, unique |
-| `display_name` | string    | not null                  |
-* index on `org_name, unique: true`
+| `name`     | string    | not null, indexed, unique |
+* index on `name, unique: true`
 
-### `user_organizations`
+### `user_workspaces`
 A join table to allow users to belong to many organizations and organizations to have many members.
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `org_id`      | integer   | not null, indexed     |
+| `workspace_id`      | integer   | not null, indexed     |
 | `user_id`     | integer   | not null, indexed     |
-* index on `org_id`
+* index on `workspace_id`
 * index on `user_id`
