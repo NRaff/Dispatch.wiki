@@ -30,6 +30,7 @@ A join table between `users` and the `threads` they have access to. A user may h
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `is_thread`  | boolean   | not null              |
+* index on `name` for quicker search
 * `is_thread` is used to define the thread as a DM or as an actual thread. Display will change accordingly.
 
 ### `messages`
