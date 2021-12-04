@@ -11,7 +11,7 @@
    * `Notification Container`
    * `Top Navigation Container`
    * `Main App`
-   * `Workspace Container`
+      * `Workspace Container`
 * `/join-workspace`
    * `Workspace Join Container`
 * `/create-workspace`
